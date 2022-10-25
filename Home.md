@@ -1,0 +1,29 @@
+Welcome to the aula-18 wiki!
+<ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="Temas.html"></a>Temas</li>
+          <li><a href=""></a> Contato</li>
+        </ul>
+      </nav>
+    </header>
+
+      <div class="texto-principal" >
+        <h1>Formadores em Ação - Programação Ensino Médio</h1>
+        <img id="imagem-principal" src="conceito-de-codificacao.jpg">
+        <p>Turma 1 - Formadores em Ação.</p>
+
+        <h2>O grupo de Estudos de Formadores em Ação tem como objetivo fornecer uma formaçãocontinuada para os profissionais de educação da Rede Estadual</h2>
+          <p>Nós fazemos parte do <u>Edutech</u>, que é um programa que ensina alunos e alunas da rede a aprenderem uma nova habilidade: programar!</p>
+          <p>Participantes do Grupo: Marcelo Paludetto (Alura), Olivia (Alura), Professores e professoras (SEED)</p>
+    </div>
+
+    <div class="lista">
+      <h2>Benefícios de participar do grupo de estudos</h2>
+        <ul>
+          <li class="itens">Conhecer os professores e as professoras da SEED</li>
+          <li class="itens">Resolver dúvidas em grupo</li>
+          <li class="itens">Construir espaços para colaboração</li>
+        </ul>
+    </div>  
+  </body>
+</html># 
